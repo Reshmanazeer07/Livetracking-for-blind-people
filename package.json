@@ -1,0 +1,19 @@
+{
+  "name": "blindtrackerapp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:http": "npx http-server www -p 8080",
+    "start:https": "npx http-server www -S -C cert.pem -K key.pem -p 8443"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@capacitor/android": "^7.4.4",
+    "@capacitor/cli": "^7.4.4",
+    "@capacitor/core": "^7.4.4"
+  }
+}
